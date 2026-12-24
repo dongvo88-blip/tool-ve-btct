@@ -15,8 +15,8 @@ namespace ToolVeBTCT.Cad
     {
         private static BeamModel _lastModel = BeamModel.CreateDefault2Span();
 
-        [CommandMethod("BTDAM")]
-        [CommandMethod("BTD")]
+        [CommandMethod("BT_DAM")]
+        [CommandMethod("BT_D")]
         public void DrawBeamWithDialog()
         {
             Document? doc = AcadApp.DocumentManager.MdiActiveDocument;
@@ -34,7 +34,7 @@ namespace ToolVeBTCT.Cad
             ExecuteDraw(doc, _lastModel);
         }
 
-        [CommandMethod("BTD_NHANH")]
+        [CommandMethod("BT_DAM_NHANH")]
         public void DrawBeamQuick()
         {
             Document? doc = AcadApp.DocumentManager.MdiActiveDocument;

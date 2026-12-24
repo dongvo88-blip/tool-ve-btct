@@ -11,7 +11,7 @@ namespace ToolVeBTCT.Cad
         public void Initialize()
         {
             Document? doc = AcadApp.DocumentManager.MdiActiveDocument;
-            doc?.Editor.WriteMessage("\n[Tool Vẽ BTCT] Khởi tạo thành công (TCVN 5574:2018). Gõ lệnh BTDAM hoặc BTD (nhanh: BTD_NHANH) để vẽ Dầm BTCT.");
+            doc?.Editor.WriteMessage("\n[Tool Vẽ BTCT] Khởi tạo thành công (TCVN 5574:2018). Gõ lệnh BT_DAM hoặc BT_D (nhanh: BT_DAM_NHANH) để vẽ Dầm BTCT.");
         }
 
         public void Terminate()
