@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0"
+                    AutodeskProduct="AutoCAD"
+                    Name="ToolVeBTCT"
+                    Description="Tool Vẽ BTCT theo tiêu chuẩn TCVN 5574:2018 (Dầm, Cột, Sàn, Móng, Thống kê cốt thép)"
+                    AppVersion="1.0.0"
+                    ProductCode="{9C8C7E2B-4A6A-4E21-9A3E-7D6E8F1A2B3C}"
+                    UpgradeCode="{1F4D2A9E-8C3B-4B1D-B5C9-2E4A6F7D8C9A}">
+  <CompanyDetails Name="ToolVeBTCT" />
+  <Components Description="AutoCAD 2020 (net47)">
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R23.1" SeriesMax="R23.1" />
+    <ComponentEntry AppName="ToolVeBTCT" Version="1.0.0" ModuleName="./Contents/net47/ToolVeBTCT.ACAD2020.dll" LoadOnAutoCADStartup="True">
+      <Commands GroupName="TOOL_VE_BTCT">
+        <Command Local="VD" Global="VD" />
+        <Command Local="VD_NHANH" Global="VD_NHANH" />
+      </Commands>
+    </ComponentEntry>
+  </Components>
+  <Components Description="AutoCAD 2021-2024 (net48)">
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R24.0" SeriesMax="R24.3" />
+    <ComponentEntry AppName="ToolVeBTCT" Version="1.0.0" ModuleName="./Contents/net48/ToolVeBTCT.ACAD2021_2024.dll" LoadOnAutoCADStartup="True">
+      <Commands GroupName="TOOL_VE_BTCT">
+        <Command Local="VD" Global="VD" />
+        <Command Local="VD_NHANH" Global="VD_NHANH" />
+      </Commands>
+    </ComponentEntry>
+  </Components>
+  <Components Description="AutoCAD 2025-2026 (net8.0-windows)">
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R25.0" SeriesMax="R25.1" />
+    <ComponentEntry AppName="ToolVeBTCT" Version="1.0.0" ModuleName="./Contents/net8.0-windows/ToolVeBTCT.ACAD2025_2026.dll" LoadOnAutoCADStartup="True">
+      <Commands GroupName="TOOL_VE_BTCT">
+        <Command Local="VD" Global="VD" />
+        <Command Local="VD_NHANH" Global="VD_NHANH" />
+      </Commands>
+    </ComponentEntry>
+  </Components>
+</ApplicationPackage>
