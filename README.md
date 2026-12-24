@@ -3,11 +3,11 @@
 Plugin AutoCAD C# .NET độc lập hỗ trợ triển khai bản vẽ kết cấu Bê Tông Cốt Thép (BTCT) theo tiêu chuẩn Việt Nam **TCVN 5574:2018** (đơn vị `mm`, thép `Ø` / `CB240-T` - `CB500-V`), hỗ trợ đa phiên bản **AutoCAD 2020–2026** (`net47`, `net48`, `net8.0-windows`).
 
 ## Lộ trình các Module
-- [x] **Module 1: Lõi chung (TCVN Core, Layer/Style, XData) + Vẽ Dầm BTCT (`VD`, `VD_NHANH`)**
-- [ ] **Module 2:** Vẽ Cột BTCT (`VC`)
-- [ ] **Module 3:** Vẽ Thép Sàn BTCT (`VS`)
-- [ ] **Module 4:** Vẽ Móng BTCT (`VM`)
-- [ ] **Module 5:** Bảng Thống Kê Cốt Thép Tự Động (`TKCT`)
+- [x] **Module 1:** Lõi chung (TCVN Core, Layer/Style, XData) + Vẽ Dầm BTCT (`BTDAM`, `BTD`, `BTD_NHANH`)
+- [ ] **Module 2:** Vẽ Cột BTCT (`BTCOT`, `BTC`)
+- [ ] **Module 3:** Vẽ Thép Sàn BTCT (`BTSAN`, `BTS`)
+- [ ] **Module 4:** Vẽ Móng BTCT (`BTMONG`, `BTM`)
+- [ ] **Module 5:** Bảng Thống Kê Cốt Thép Tự Động (`BTTK`)
 
 ## Cấu trúc thư mục
 - `src/ToolVeBTCT.Core`: Lõi tính toán TCVN, danh mục thép, hệ thống Layer chuẩn BTCT, bộ sinh hình học Dầm & dữ liệu XData (`TOOL_BTCT_REBAR`).

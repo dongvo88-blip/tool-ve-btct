@@ -11,8 +11,9 @@
     <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R23.1" SeriesMax="R23.1" />
     <ComponentEntry AppName="ToolVeBTCT" Version="1.0.0" ModuleName="./Contents/net47/ToolVeBTCT.ACAD2020.dll" LoadOnAutoCADStartup="True">
       <Commands GroupName="TOOL_VE_BTCT">
-        <Command Local="VD" Global="VD" />
-        <Command Local="VD_NHANH" Global="VD_NHANH" />
+        <Command Local="BTDAM" Global="BTDAM" />
+        <Command Local="BTD" Global="BTD" />
+        <Command Local="BTD_NHANH" Global="BTD_NHANH" />
       </Commands>
     </ComponentEntry>
   </Components>
@@ -20,8 +21,9 @@
     <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R24.0" SeriesMax="R24.3" />
     <ComponentEntry AppName="ToolVeBTCT" Version="1.0.0" ModuleName="./Contents/net48/ToolVeBTCT.ACAD2021_2024.dll" LoadOnAutoCADStartup="True">
       <Commands GroupName="TOOL_VE_BTCT">
-        <Command Local="VD" Global="VD" />
-        <Command Local="VD_NHANH" Global="VD_NHANH" />
+        <Command Local="BTDAM" Global="BTDAM" />
+        <Command Local="BTD" Global="BTD" />
+        <Command Local="BTD_NHANH" Global="BTD_NHANH" />
       </Commands>
     </ComponentEntry>
   </Components>
@@ -29,8 +31,9 @@
     <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R25.0" SeriesMax="R25.1" />
     <ComponentEntry AppName="ToolVeBTCT" Version="1.0.0" ModuleName="./Contents/net8.0-windows/ToolVeBTCT.ACAD2025_2026.dll" LoadOnAutoCADStartup="True">
       <Commands GroupName="TOOL_VE_BTCT">
-        <Command Local="VD" Global="VD" />
-        <Command Local="VD_NHANH" Global="VD_NHANH" />
+        <Command Local="BTDAM" Global="BTDAM" />
+        <Command Local="BTD" Global="BTD" />
+        <Command Local="BTD_NHANH" Global="BTD_NHANH" />
       </Commands>
     </ComponentEntry>
   </Components>
